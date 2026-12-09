@@ -19,6 +19,8 @@ function blockText(b: Block): string {
       return '';
     case 'caption':
       return b.text;
+    case 'table':
+      return b.rows.flatMap((row) => row.flatMap((cell) => cell.map((line) => line.map((i) => i.text).join('')))).join('\n');
     default:
       return b.inlines.map((i) => i.text).join('');
   }

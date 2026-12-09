@@ -1,6 +1,6 @@
 {
  "source": "https://www.openmindfulness.net",
- "generatedAt": "2026-12-09T14:29:06.681Z",
+ "generatedAt": "2026-12-09T14:46:59.620Z",
  "parts": [
   {
    "id": "introduction",
@@ -2965,124 +2965,124 @@
        ]
       },
       {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Claire"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Lucide"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Vive"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Alerte"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Panoramique"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Large"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Dégagée"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Détendue"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Relaxée"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Spacieuse"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Empathique"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Compatissante"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Altruiste"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Sensitive"
-        }
-       ]
-      },
-      {
-       "type": "paragraph",
-       "inlines": [
-        {
-         "text": "Réceptive-disponible"
-        }
-       ]
+       "type": "table",
+       "rows": [
+        [
+         [
+          [
+           {
+            "text": "Présence attentive",
+            "bold": true
+           }
+          ]
+         ],
+         [
+          [
+           {
+            "text": "Présence ouverte",
+            "bold": true
+           }
+          ]
+         ],
+         [
+          [
+           {
+            "text": "Présence bienveillante",
+            "bold": true
+           }
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           {
+            "text": "Claire"
+           }
+          ],
+          [
+           {
+            "text": "Lucide"
+           }
+          ],
+          [
+           {
+            "text": "Vive"
+           }
+          ],
+          [
+           {
+            "text": "Alerte"
+           }
+          ]
+         ],
+         [
+          [
+           {
+            "text": "Panoramique"
+           }
+          ],
+          [
+           {
+            "text": "Large"
+           }
+          ],
+          [
+           {
+            "text": "Dégagée"
+           }
+          ],
+          [
+           {
+            "text": "Détendue"
+           }
+          ],
+          [
+           {
+            "text": "Relaxée"
+           }
+          ],
+          [
+           {
+            "text": "Spacieuse"
+           }
+          ]
+         ],
+         [
+          [
+           {
+            "text": "Empathique"
+           }
+          ],
+          [
+           {
+            "text": "Compatissante"
+           }
+          ],
+          [
+           {
+            "text": "Altruiste"
+           }
+          ],
+          [
+           {
+            "text": "Sensitive"
+           }
+          ],
+          [
+           {
+            "text": "Réceptive-disponible"
+           }
+          ]
+         ]
+        ]
+       ],
+       "widths": [
+        214,
+        214,
+        214
+       ],
+       "header": true
       },
       {
        "type": "heading",
@@ -16569,6 +16569,112 @@
          "text": "Correspondances entre les six points de la pratique et les six premières étapes :"
         }
        ]
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         [
+          [
+           {
+            "text": "1 – La présence attentive au corps"
+           }
+          ]
+         ],
+         [
+          [
+           {
+            "text": "ETAPE 1"
+           }
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           {
+            "text": "2 – La présence attentive à la respiration"
+           }
+          ]
+         ],
+         [
+          [
+           {
+            "text": "ETAPE 2"
+           }
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           {
+            "text": "3 – La présence ouverte à ce qui nous entoure"
+           }
+          ]
+         ],
+         [
+          [
+           {
+            "text": "ETAPE 3"
+           }
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           {
+            "text": "4 – La présence ouverte relâchée"
+           }
+          ]
+         ],
+         [
+          [
+           {
+            "text": "ETAPE 4"
+           }
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           {
+            "text": "5 – La présence bienveillante : accueillir -offrir"
+           }
+          ]
+         ],
+         [
+          [
+           {
+            "text": "ETAPE 6"
+           }
+          ]
+         ]
+        ],
+        [
+         [
+          [
+           {
+            "text": "6 – L’intégration des pensées et des émotions"
+           }
+          ]
+         ],
+         [
+          [
+           {
+            "text": "ETAPE 5"
+           }
+          ]
+         ]
+        ]
+       ],
+       "widths": [
+        377,
+        122
+       ],
+       "header": false
       },
       {
        "type": "paragraph",

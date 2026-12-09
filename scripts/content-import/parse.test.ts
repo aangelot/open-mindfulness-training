@@ -81,6 +81,27 @@ describe('parsePostHtml', () => {
     ]);
   });
 
+  it('keeps tables, with their column widths and header row', () => {
+    // As on the site: paragraphs in cells, with stray closing tags.
+    const { blocks } = parsePostHtml(
+      '<p>Avant</p><table><tbody><tr><td width="200"><strong>Attentive</strong></td><td width="100"><strong>Ouverte</strong></td></tr>' +
+        '<tr><td width="200">&nbsp;</p><p>Claire</p><p>Vive</p><p>&nbsp;</td><td width="100">Large</td></tr></tbody></table><p>Après</p>',
+    );
+    expect(blocks).toEqual([
+      { type: 'paragraph', inlines: [{ text: 'Avant' }] },
+      {
+        type: 'table',
+        widths: [200, 100],
+        header: true,
+        rows: [
+          [[[{ text: 'Attentive', bold: true }]], [[{ text: 'Ouverte', bold: true }]]],
+          [[[{ text: 'Claire' }], [{ text: 'Vive' }]], [[{ text: 'Large' }]]],
+        ],
+      },
+      { type: 'paragraph', inlines: [{ text: 'Après' }] },
+    ]);
+  });
+
   it('decodes every entity and drops leading arrow markers', () => {
     const { blocks } = parsePostHtml(
       '<p><strong>&gt; à Voir la conclusion.</strong></p><p>-&gt; Voir le chapitre 1</p><p>2&prime; &lsquo;x&rsquo;</p>',

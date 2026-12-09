@@ -98,6 +98,23 @@ function pushImage(img: HTMLElement, blocks: Block[]) {
   if (url && width > 0 && height > 0) blocks.push({ type: 'image', url, width, height });
 }
 
+/** A cell holds either paragraphs (one line each) or bare text. */
+function cellLines(td: HTMLElement): Inline[][] {
+  const paragraphs = td.querySelectorAll('p').map(inlinesOf).filter((l) => !isEmpty(l));
+  if (paragraphs.length > 0) return paragraphs;
+  const text = inlinesOf(td);
+  return isEmpty(text) ? [] : [text];
+}
+
+function parseTable(table: HTMLElement): Extract<Block, { type: 'table' }> | null {
+  const trs = table.querySelectorAll('tr');
+  const rows = trs.map((tr) => tr.querySelectorAll('td, th').map(cellLines));
+  if (rows.length === 0 || rows[0].length === 0) return null;
+  const widths = trs[0].querySelectorAll('td, th').map((td) => Number(td.getAttribute('width')) || 1);
+  const header = rows.length > 1 && rows[0].every((cell) => cell.length > 0 && cell.flat().every((i) => i.bold));
+  return { type: 'table', rows, widths, header };
+}
+
 export interface ParsedPost {
   /** Text of the h3 opening the content, if any (often the human title). Kept in `blocks`. */
   title: string | null;
@@ -146,14 +163,18 @@ export function parsePostHtml(rendered: string): ParsedPost {
   const blocks: Block[] = [];
   let title: string | null = null;
 
-  for (const el of root.querySelectorAll('h3, h4, h5, p, ul, ol, img')) {
-    // Skip elements nested in a list item: they are handled with the list.
+  for (const el of root.querySelectorAll('h3, h4, h5, p, ul, ol, img, table')) {
+    // Skip elements nested in a table or a list item: they are handled with it.
+    if (el.tagName !== 'TABLE' && el.closest('table')) continue;
     if (el.closest('li') && el.tagName !== 'UL' && el.tagName !== 'OL') continue;
     if ((el.tagName === 'UL' || el.tagName === 'OL') && el.parentNode?.closest?.('li')) continue;
 
     const tag = el.tagName.toLowerCase();
     if (tag === 'img') {
       pushImage(el, blocks);
+    } else if (tag === 'table') {
+      const table = parseTable(el);
+      if (table) blocks.push(table);
     } else if (tag === 'h5') {
       // Only used as diagram captions ("Schéma 1", then its title).
       const text = inlinesOf(el).map((i) => i.text).join('').trim();

@@ -17,7 +17,12 @@ export type Block =
   /** A diagram or illustration. `url` is the site's file; the app embeds a copy (generated/book-images.ts). */
   | { type: 'image'; url: string; width: number; height: number }
   /** Caption under a diagram ("Schéma 1"). */
-  | { type: 'caption'; text: string };
+  | { type: 'caption'; text: string }
+  /**
+   * A table: rows of cells, each cell a list of lines. `widths`: relative column widths from the site.
+   * `header`: the first row is a header (entirely bold on the site).
+   */
+  | { type: 'table'; rows: Inline[][][][]; widths: number[]; header: boolean };
 
 export type SectionKind =
   | 'expose' // E n

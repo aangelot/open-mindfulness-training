@@ -279,6 +279,15 @@
       "title": "Pratiquer cette étape",
       "body": "Faites cette pratique type en 20, 30 ou 40 minutes, guidée par les audios du livre ou en version épurée.",
       "start": "Pratiquer avec l’audio guidé"
+    },
+    "image": {
+      "open": "Agrandir l’image",
+      "hint": "Appui long pour enregistrer l’image",
+      "close": "Fermer",
+      "save": "Enregistrer l’image",
+      "zoomHint": "Pincez ou touchez deux fois pour zoomer",
+      "saved": "Image enregistrée dans « {{folder}} »",
+      "saveFailed": "L’image n’a pas pu être enregistrée."
     }
   },
   "profile": {

@@ -13,7 +13,11 @@ export interface Inline {
 export type Block =
   | { type: 'heading'; level: 3 | 4; inlines: Inline[] }
   | { type: 'paragraph'; inlines: Inline[] }
-  | { type: 'list'; ordered: boolean; items: Inline[][] };
+  | { type: 'list'; ordered: boolean; items: Inline[][] }
+  /** A diagram or illustration. `url` is the site's file; the app embeds a copy (generated/book-images.ts). */
+  | { type: 'image'; url: string; width: number; height: number }
+  /** Caption under a diagram ("Schéma 1"). */
+  | { type: 'caption'; text: string };
 
 export type SectionKind =
   | 'expose' // E n

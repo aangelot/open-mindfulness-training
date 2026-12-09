@@ -1,6 +1,6 @@
 {
  "source": "https://www.openmindfulness.net",
- "generatedAt": "2026-11-18T13:23:12.088Z",
+ "generatedAt": "2026-12-09T14:29:06.681Z",
  "parts": [
   {
    "id": "introduction",
@@ -935,11 +935,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/05/2.INTRODUCTION-P1.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -960,11 +960,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Exercice",
-         "bold": true
+         "text": "Exercice"
         }
        ]
       },
@@ -995,7 +995,19 @@
          {
           "text": " : vos yeux sont ouverts, les globes oculaires complétement relâchés, dans un champ de vision qui est alors naturellement très large : le « regard panoramique ».\n……"
          }
-        ],
+        ]
+       ]
+      },
+      {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/05/PRATIQUE-1-1024x650.png",
+       "width": 980,
+       "height": 622
+      },
+      {
+       "type": "list",
+       "ordered": false,
+       "items": [
         [
          {
           "text": "Enfin, "
@@ -1197,6 +1209,16 @@
          "text": "de quelque chose qui est autre ». Nous pouvons nous représenter ce processus cognitif sur le modèle « centre-périphérie » dans lequel il y a au centre le « moi-sujet » et tout autour, à la périphérie, « toutes les choses », toutes les expériences que vit le « moi-sujet ». Nous avons ainsi deux pôles sujet-objets ou centre-périphérie. Le sujet est central et ce que je vis, ce que vit le sujet que je suis, est à la périphérie. Entre ces deux pôles sujet-objet, diverses relations se constituent. Nous allons parler de ces relations comme de polarisations* en considérant le sujet et ses objets comme deux pôles. Ces deux pôles, comme dans une analogie électromagnétique existent l’un par rapport à l’autre, le plus existe par rapport au moins. Les relations entre les deux pôles peuvent se schématiser en positives, négatives ou neutres, ce qui correspondrait dans l’analogie à attraction, répulsion et indifférence. Ce modèle « centre-périphérie » et cette notion de polarisation de la conscience habituelle vont nous aider par la suite à comprendre la pratique. Nous l’illustrerons par le schéma ci-dessous :"
         }
        ]
+      },
+      {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/05/shema1.png",
+       "width": 461,
+       "height": 364
+      },
+      {
+       "type": "caption",
+       "text": "Schéma 1\nLe modèle centre-périphérie, la polarisation de la conscience habituelle"
       },
       {
        "type": "paragraph",
@@ -2245,11 +2267,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/05/2.Chapitre-2-P2.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -2262,11 +2284,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Exercice",
-         "bold": true
+         "text": "Exercice"
         }
        ]
       },
@@ -2418,11 +2440,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/05/3.Chapitre-2-P3.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -2435,11 +2457,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Exercice",
-         "bold": true
+         "text": "Exercice"
         }
        ]
       },
@@ -2554,6 +2576,12 @@
        ]
       },
       {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/05/SCHEMA-2-LE-REGARD-PANORAMIQUE.png",
+       "width": 847,
+       "height": 649
+      },
+      {
        "type": "paragraph",
        "inlines": [
         {
@@ -2596,11 +2624,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/05/4.Chapitre-2-P4.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -2613,11 +2641,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Exercice",
-         "bold": true
+         "text": "Exercice"
         }
        ]
       },
@@ -2900,6 +2928,12 @@
          "text": "Cette troisième dimension découle des deux premières. Lorsqu’on est à la fois ouvert et attentif à l’autre, on entre en empathie avec lui. Dans la participation de cette empathie se vit une communion sensitive qui est source de bienveillance et de bonté non-égoïste. Cette bonté ne vit pas l’autre comme autre que soi. En celle-ci, nous faisons corps avec l’autre, et prenons soin de lui comme de nous-même. Cette communion est le cœur de l’empathie bienveillante aussi nommée compassion."
         }
        ]
+      },
+      {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/05/schema3-trois-dimensions.png",
+       "width": 966,
+       "height": 578
       }
      ]
     },
@@ -3246,11 +3280,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "La pratique principale",
-         "bold": true
+         "text": "La pratique principale"
         }
        ]
       },
@@ -3263,11 +3297,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "La conclusion : « un souhait altruiste bienveillant »",
-         "bold": true
+         "text": "La conclusion : « un souhait altruiste bienveillant »"
         }
        ]
       },
@@ -3358,11 +3392,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Le premier outil : l’attention ou présence attentive",
-         "bold": true
+         "text": "Le premier outil : l’attention ou présence attentive"
         }
        ]
       },
@@ -3391,11 +3425,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "L’histoire de Shrona : « régler la tension de l’attention »",
-         "bold": true
+         "text": "L’histoire de Shrona : « régler la tension de l’attention »"
         }
        ]
       },
@@ -3454,11 +3488,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Le deuxième outil : le rappel",
-         "bold": true
+         "text": "Le deuxième outil : le rappel"
         }
        ]
       },
@@ -3531,11 +3565,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Les rappels instantanés",
-         "bold": true
+         "text": "Les rappels instantanés"
         }
        ]
       },
@@ -3556,11 +3590,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Les rappels « petites pauses »",
-         "bold": true
+         "text": "Les rappels « petites pauses »"
         }
        ]
       },
@@ -3573,11 +3607,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Les rappels en situations particulières",
-         "bold": true
+         "text": "Les rappels en situations particulières"
         }
        ]
       },
@@ -3691,11 +3725,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "1 – La paresse",
-         "bold": true
+         "text": "1 – La paresse"
         }
        ]
       },
@@ -3708,11 +3742,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "2 – L’oubli",
-         "bold": true
+         "text": "2 – L’oubli"
         }
        ]
       },
@@ -3725,11 +3759,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "3 – L’agitation",
-         "bold": true
+         "text": "3 – L’agitation"
         }
        ]
       },
@@ -3742,11 +3776,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "4 – La torpeur",
-         "bold": true
+         "text": "4 – La torpeur"
         }
        ]
       },
@@ -3759,11 +3793,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "5 – Le manque d’intervention",
-         "bold": true
+         "text": "5 – Le manque d’intervention"
         }
        ]
       },
@@ -3776,11 +3810,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "6 – L’excès d’intervention",
-         "bold": true
+         "text": "6 – L’excès d’intervention"
         }
        ]
       },
@@ -3802,20 +3836,20 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "1- Les quatre remèdes à la paresse",
-         "bold": true
+         "text": "1- Les quatre remèdes à la paresse"
         }
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "La motivation",
-         "bold": true
+         "text": "La motivation"
         }
        ]
       },
@@ -3835,11 +3869,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "L’effort*",
-         "bold": true
+         "text": "L’effort*"
         }
        ]
       },
@@ -3852,11 +3886,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "La confiance",
-         "bold": true
+         "text": "La confiance"
         }
        ]
       },
@@ -3869,11 +3903,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Les bonnes expériences méditatives",
-         "bold": true
+         "text": "Les bonnes expériences méditatives"
         }
        ]
       },
@@ -3894,11 +3928,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "2 – Le remède à l’oubli est le rappel",
-         "bold": true
+         "text": "2 – Le remède à l’oubli est le rappel"
         }
        ]
       },
@@ -3911,11 +3945,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "3 – Le remède à l’agitation est la détente",
-         "bold": true
+         "text": "3 – Le remède à l’agitation est la détente"
         }
        ]
       },
@@ -3959,11 +3993,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "4 – Le remède à la torpeur est la stimulation",
-         "bold": true
+         "text": "4 – Le remède à la torpeur est la stimulation"
         }
        ]
       },
@@ -3992,11 +4026,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "5 – Le remède à l’absence d’intervention est l’intervention appropriée",
-         "bold": true
+         "text": "5 – Le remède à l’absence d’intervention est l’intervention appropriée"
         }
        ]
       },
@@ -4017,11 +4051,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "6 – Le remède à l’excès d’intervention est la non-intervention",
-         "bold": true
+         "text": "6 – Le remède à l’excès d’intervention est la non-intervention"
         }
        ]
       },
@@ -4188,11 +4222,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -4395,11 +4429,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Etirements",
-         "bold": true
+         "text": "Etirements"
         }
        ]
       },
@@ -4460,11 +4494,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Rebondissements",
-         "bold": true
+         "text": "Rebondissements"
         }
        ]
       },
@@ -4495,11 +4529,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Sautillements",
-         "bold": true
+         "text": "Sautillements"
         }
        ]
       },
@@ -4535,11 +4569,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Automassages",
-         "bold": true
+         "text": "Automassages"
         }
        ]
       },
@@ -4578,11 +4612,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Les 4 étapes des automassages",
-         "bold": true
+         "text": "Les 4 étapes des automassages"
         }
        ]
       },
@@ -4633,11 +4667,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/4.ETAPE-1-P7.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -4720,11 +4754,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/5.ETAPE-1-P8.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -4828,6 +4862,12 @@
        ]
       },
       {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/04/etirements-du-dos.png",
+       "width": 515,
+       "height": 219
+      },
+      {
        "type": "list",
        "ordered": false,
        "items": [
@@ -4883,6 +4923,12 @@
        ]
       },
       {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/04/Torsion-du-buste-.png",
+       "width": 281,
+       "height": 329
+      },
+      {
        "type": "list",
        "ordered": false,
        "items": [
@@ -4911,6 +4957,12 @@
          "text": "3. Étirements latéraux avec ouverture de la cage thoracique"
         }
        ]
+      },
+      {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/04/etirements-latéraux-.png",
+       "width": 321,
+       "height": 318
       },
       {
        "type": "list",
@@ -4962,6 +5014,12 @@
        ]
       },
       {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/04/Bomber-la-poitrine-.png",
+       "width": 354,
+       "height": 284
+      },
+      {
        "type": "list",
        "ordered": false,
        "items": [
@@ -4985,6 +5043,12 @@
          "text": "b- La vague"
         }
        ]
+      },
+      {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/04/La-vague.png",
+       "width": 814,
+       "height": 193
       },
       {
        "type": "list",
@@ -5032,6 +5096,12 @@
        ]
       },
       {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/04/rotation-des-epaules-.png",
+       "width": 286,
+       "height": 327
+      },
+      {
        "type": "list",
        "ordered": false,
        "items": [
@@ -5067,6 +5137,12 @@
        ]
       },
       {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/04/flexions-tete-.png",
+       "width": 629,
+       "height": 334
+      },
+      {
        "type": "list",
        "ordered": false,
        "items": [
@@ -5079,7 +5155,19 @@
          {
           "text": "Quand la tête est vers l’arrière, c’est la gorge qui s’étire, posez votre attention au niveau de la gorge."
          }
-        ],
+        ]
+       ]
+      },
+      {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/04/flexions-tete-2.png",
+       "width": 771,
+       "height": 318
+      },
+      {
+       "type": "list",
+       "ordered": false,
+       "items": [
         [
          {
           "text": "Puis penchez la tête sur le côté, amenez l’oreille droite vers l’épaule droite, puis l’oreille gauche vers l’épaule gauche, lentement. La respiration est naturelle."
@@ -5128,6 +5216,12 @@
          "text": "7. Bascule et rotation des hanches et du bassin"
         }
        ]
+      },
+      {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/04/Bascule-et-rotation-hanches-bassin-.png",
+       "width": 424,
+       "height": 308
       },
       {
        "type": "list",
@@ -5341,6 +5435,12 @@
          "text": "\nQue l’on soit assis au sol ou sur une chaise, l’utilisation d’un coussin épais facilite le positionnement du bassin et du dos, qu’il soutient."
         }
        ]
+      },
+      {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/04/en-tailleur.png",
+       "width": 611,
+       "height": 820
       }
      ]
     },
@@ -5440,11 +5540,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -6126,11 +6226,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -6787,11 +6887,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Instantanés",
-         "bold": true
+         "text": "Instantanés"
         }
        ]
       },
@@ -6807,11 +6907,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Petites pauses",
-         "bold": true
+         "text": "Petites pauses"
         }
        ]
       },
@@ -6827,11 +6927,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Situations particulières",
-         "bold": true
+         "text": "Situations particulières"
         }
        ]
       },
@@ -7081,11 +7181,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -7143,11 +7243,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/3.ETAPE-2-P12.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -7230,11 +7330,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/4.ETAPE-2-P13.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -7305,11 +7405,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/5.ETAPE-2-P14.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -7395,11 +7495,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/6.ETAPE-2-P15.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -7498,11 +7598,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/7.ETAPE-2-P16.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -7570,11 +7670,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/8.ETAPE-2-P17.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -7672,11 +7772,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -8153,11 +8253,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Instantanés",
-         "bold": true
+         "text": "Instantanés"
         }
        ]
       },
@@ -8173,11 +8273,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Petites pauses",
-         "bold": true
+         "text": "Petites pauses"
         }
        ]
       },
@@ -8193,11 +8293,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Situations particulières",
-         "bold": true
+         "text": "Situations particulières"
         }
        ]
       },
@@ -8508,11 +8608,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -8842,11 +8942,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -8950,11 +9050,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/12.ETAPE-3-P21.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -9044,11 +9144,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/14.ETAPE-3-P22.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -9092,11 +9192,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Pour l’élément terre",
-         "bold": true
+         "text": "Pour l’élément terre"
         }
        ]
       },
@@ -9117,11 +9217,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Pour l’élément eau",
-         "bold": true
+         "text": "Pour l’élément eau"
         }
        ]
       },
@@ -9152,11 +9252,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Pour l’élément feu",
-         "bold": true
+         "text": "Pour l’élément feu"
         }
        ]
       },
@@ -9187,11 +9287,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Pour l’élément air",
-         "bold": true
+         "text": "Pour l’élément air"
         }
        ]
       },
@@ -9222,11 +9322,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Pour l’élément espace",
-         "bold": true
+         "text": "Pour l’élément espace"
         }
        ]
       },
@@ -9291,11 +9391,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -9346,11 +9446,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Observation de l’expérience",
-         "bold": true
+         "text": "Observation de l’expérience"
         }
        ]
       },
@@ -9395,11 +9495,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/16.ETAPE-3-P24.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -9539,11 +9639,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -9611,11 +9711,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/17.ETAPE-3-P25.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -9668,11 +9768,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Exercices",
-         "bold": true
+         "text": "Exercices"
         }
        ]
       },
@@ -9701,11 +9801,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/18.ETAPE-3-Attitudes-conseil-et-resume.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "L’attitude caractéristique de la troisième étape",
-         "bold": true
+         "text": "L’attitude caractéristique de la troisième étape"
         }
        ]
       },
@@ -9766,11 +9866,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Le conseil de la troisième étape",
-         "bold": true
+         "text": "Le conseil de la troisième étape"
         }
        ]
       },
@@ -9783,11 +9883,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Le résumé de la troisième étape",
-         "bold": true
+         "text": "Le résumé de la troisième étape"
         }
        ]
       },
@@ -9996,11 +10096,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Petites pauses",
-         "bold": true
+         "text": "Petites pauses"
         }
        ]
       },
@@ -10021,11 +10121,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Situations particulières",
-         "bold": true
+         "text": "Situations particulières"
         }
        ]
       },
@@ -10451,11 +10551,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -10529,11 +10629,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/05/8.ETAPE-4-P27.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -10610,11 +10710,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -10790,11 +10890,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/11.ETAPE-4-Attitudes-conseil-et-resume.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "L’attitude caractéristique de la quatrième étape",
-         "bold": true
+         "text": "L’attitude caractéristique de la quatrième étape"
         }
        ]
       },
@@ -10840,11 +10940,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Le conseil de la quatrième étape",
-         "bold": true
+         "text": "Le conseil de la quatrième étape"
         }
        ]
       },
@@ -10857,11 +10957,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Le résumé de la quatrième étape",
-         "bold": true
+         "text": "Le résumé de la quatrième étape"
         }
        ]
       },
@@ -10886,11 +10986,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/12.ETAPE-4-Pratique-type.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Session assise : La présence ouverte et relâchée (30 – 40 mn)",
-         "bold": true
+         "text": "Session assise : La présence ouverte et relâchée (30 – 40 mn)"
         }
        ]
       },
@@ -11035,11 +11135,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Instantanés",
-         "bold": true
+         "text": "Instantanés"
         }
        ]
       },
@@ -11055,11 +11155,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Petites pauses",
-         "bold": true
+         "text": "Petites pauses"
         }
        ]
       },
@@ -11080,11 +11180,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Situations particulières",
-         "bold": true
+         "text": "Situations particulières"
         }
        ]
       },
@@ -11648,11 +11748,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/10.ETAPE-5-P29.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -11688,11 +11788,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Exercice (Durée : 5 à 10 mn)",
-         "bold": true
+         "text": "Exercice (Durée : 5 à 10 mn)"
         }
        ]
       },
@@ -11740,11 +11840,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/11.ETAPE-5-P30.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -11840,11 +11940,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -11928,11 +12028,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -12541,11 +12641,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -12620,11 +12720,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -12699,11 +12799,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -12807,11 +12907,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/22.ETAPE-5-P33.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -12874,11 +12974,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/23.ETAPE-5-P34.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -13176,11 +13276,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/26.ETAPE-6-Pratique-type.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "L’intégration des pensées et des émotions dans la pleine présence (30 – 40 mn)",
-         "bold": true
+         "text": "L’intégration des pensées et des émotions dans la pleine présence (30 – 40 mn)"
         }
        ]
       },
@@ -13266,11 +13366,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Pour l’entrainement à l’intégration des pensées",
-         "bold": true
+         "text": "Pour l’entrainement à l’intégration des pensées"
         }
        ]
       },
@@ -13317,11 +13417,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Pour l’entrainement à l’intégration des émotions",
-         "bold": true
+         "text": "Pour l’entrainement à l’intégration des émotions"
         }
        ]
       },
@@ -13391,11 +13491,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "« L’intégration des pensées et des émotions dans la pleine présence »",
-         "bold": true
+         "text": "« L’intégration des pensées et des émotions dans la pleine présence »"
         }
        ]
       },
@@ -13408,11 +13508,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Instantanés",
-         "bold": true
+         "text": "Instantanés"
         }
        ]
       },
@@ -13428,11 +13528,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Petites pauses",
-         "bold": true
+         "text": "Petites pauses"
         }
        ]
       },
@@ -13453,11 +13553,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Situations particulières",
-         "bold": true
+         "text": "Situations particulières"
         }
        ]
       },
@@ -13774,11 +13874,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/4.ETAPE-6-P35.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -13952,11 +14052,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -14285,11 +14385,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/9.ETAPE-6-P37.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -14500,11 +14600,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/13.ETAPE-6-P38.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -14615,11 +14715,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/14.ETAPE-6-P39.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -15074,11 +15174,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/04/23.ETAPE-6-P40.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -15091,11 +15191,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Exercice",
-         "bold": true
+         "text": "Exercice"
         }
        ]
       },
@@ -15442,11 +15542,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Instantanés",
-         "bold": true
+         "text": "Instantanés"
         }
        ]
       },
@@ -15462,11 +15562,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Petites pauses",
-         "bold": true
+         "text": "Petites pauses"
         }
        ]
       },
@@ -15492,11 +15592,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Situations particulières",
-         "bold": true
+         "text": "Situations particulières"
         }
        ]
       },
@@ -15838,11 +15938,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/05/3.ETAPE-7-P41.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -16393,11 +16493,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "En général",
-         "bold": true
+         "text": "En général"
         }
        ]
       },
@@ -16410,11 +16510,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "En particulier",
-         "bold": true
+         "text": "En particulier"
         }
        ]
       },
@@ -16523,11 +16623,11 @@
      "pdfUrl": "https://www.openmindfulness.net/wp-content/uploads/2019/05/8.ETAPE-7-P43.pdf",
      "blocks": [
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Descriptif",
-         "bold": true
+         "text": "Descriptif"
         }
        ]
       },
@@ -16552,11 +16652,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Les cinq points",
-         "bold": true
+         "text": "Les cinq points"
         }
        ]
       },
@@ -17024,11 +17124,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Instantanés",
-         "bold": true
+         "text": "Instantanés"
         }
        ]
       },
@@ -17044,11 +17144,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Petites pauses",
-         "bold": true
+         "text": "Petites pauses"
         }
        ]
       },
@@ -17069,11 +17169,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Situations particulières",
-         "bold": true
+         "text": "Situations particulières"
         }
        ]
       },
@@ -17803,11 +17903,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "La voie de l’instant présent",
-         "bold": true
+         "text": "La voie de l’instant présent"
         }
        ]
       },
@@ -18178,11 +18278,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Instantanés",
-         "bold": true
+         "text": "Instantanés"
         }
        ]
       },
@@ -18198,11 +18298,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Petites pauses",
-         "bold": true
+         "text": "Petites pauses"
         }
        ]
       },
@@ -18223,11 +18323,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Situations particulières",
-         "bold": true
+         "text": "Situations particulières"
         }
        ]
       },
@@ -18396,6 +18496,12 @@
          "text": "L’écosystème pédagogique comprend six éléments interdépendants :"
         }
        ]
+      },
+      {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/05/ecosysteme.png",
+       "width": 829,
+       "height": 847
       },
       {
        "type": "heading",
@@ -18607,11 +18713,11 @@
        ]
       },
       {
-       "type": "paragraph",
+       "type": "heading",
+       "level": 4,
        "inlines": [
         {
-         "text": "Le protocole en huit étapes",
-         "bold": true
+         "text": "Le protocole en huit étapes"
         }
        ]
       },
@@ -18622,6 +18728,12 @@
          "text": "Le tableau ci-dessous résume la progression des huit étapes du protocole d’entrainement. Il met en évidence la relation entre les étapes, les dimensions de la pleine présence et les attitudes pratiques correspondantes."
         }
        ]
+      },
+      {
+       "type": "image",
+       "url": "https://www.openmindfulness.net/wp-content/uploads/2019/05/etapes-protocole-1024x941.png",
+       "width": 980,
+       "height": 901
       },
       {
        "type": "heading",

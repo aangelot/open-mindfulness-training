@@ -1,5 +1,5 @@
 import { setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ActivityIndicator, Pressable, StyleSheet, View, type GestureResponderEvent } from 'react-native';
 
@@ -21,13 +21,18 @@ interface Props {
   /** Shown on the lock screen and in the media notification. */
   title: string;
   artist?: string;
+  /**
+   * A listening ended: the audio reached its end, or the player was left (section changed or closed).
+   * `listenedSeconds` is the furthest position reached.
+   */
+  onListened?: (listening: { startedAt: string; listenedSeconds: number; completed: boolean }) => void;
 }
 
 /**
  * Inline player for one audio: play/pause, ±10 s, tap-to-seek progress.
  * Keeps playing with the screen locked (lock screen controls are required on Android).
  */
-export function AudioPlayerBar({ url, title, artist = 'Open Mindfulness' }: Props) {
+export function AudioPlayerBar({ url, title, artist = 'Open Mindfulness', onListened }: Props) {
   const { t } = useTranslation();
   const { colors } = useTheme();
   // If the light version cannot be streamed, fall back to the site's original file.
@@ -37,12 +42,29 @@ export function AudioPlayerBar({ url, title, artist = 'Open Mindfulness' }: Prop
   const activated = useRef(false);
   const [width, setWidth] = useState(0);
 
+  // The current listening: from the first play to the end of the audio or the player's unmount.
+  const listening = useRef<{ startedAt: string; furthest: number } | null>(null);
+  const report = useRef(onListened);
+  useEffect(() => {
+    report.current = onListened;
+  }, [onListened]);
+  const endListening = useCallback((completed: boolean, total?: number) => {
+    const l = listening.current;
+    listening.current = null;
+    if (l) report.current?.({ startedAt: l.startedAt, listenedSeconds: Math.round(completed && total ? total : l.furthest), completed });
+  }, []);
+
   useEffect(() => {
     const sub = player.addListener('playbackStatusUpdate', (s) => {
       if (s.error) setUseOriginal(true);
+      const l = listening.current;
+      if (l && s.playing) l.furthest = Math.max(l.furthest, s.currentTime);
+      if (s.didJustFinish) endListening(true, s.duration);
     });
     return () => sub.remove();
-  }, [player]);
+  }, [player, endListening]);
+
+  useEffect(() => () => endListening(false), [endListening]);
 
   const duration = status.duration || trackSeconds(url) || 0;
   const ended = status.didJustFinish || (duration > 0 && status.currentTime >= duration - 0.5);
@@ -58,6 +80,7 @@ export function AudioPlayerBar({ url, title, artist = 'Open Mindfulness' }: Prop
       activated.current = true;
     }
     if (ended) await player.seekTo(0);
+    listening.current ??= { startedAt: new Date().toISOString(), furthest: 0 };
     player.play();
   }
 

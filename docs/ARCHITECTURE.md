@@ -1,6 +1,6 @@
 # Architecture — Open Mindfulness Training (application mobile)
 
-> Mise à jour : 18 novembre 2026. Socle, volets Livre, Carnet et Méditations en place, parcours guidé sur l’accueil, Profil (statistiques, liens du site, dons, pages légales), rappel du soir.
+> Mise à jour : 9 décembre 2026. Socle, volets Livre, Carnet et Méditations en place, parcours guidé sur l’accueil, Profil (statistiques, liens du site, dons, pages légales), rappel du soir.
 
 ## 1. Objectifs et contraintes
 
@@ -71,6 +71,7 @@ OMT_app/
 │   │   ├── program.ts              # Les 8 semaines en données (pratiques assises, rappels, E8), partagé Carnet / Méditations
 │   │   ├── cycle.ts                # Calculs purs des cycles (jour, semaine en cours)
 │   │   ├── cycle-store.ts          # Lecture des cycles (SQLite), dont le cycle en cours : Carnet, accueil, Méditations
+│   │   ├── meditation-sessions.ts  # Enregistrement des séances (Méditations et lecteur du livre)
 │   │   ├── notifications/          # Rappel du soir du carnet : evenings.ts (calcul pur), day-reminder.ts, synchronisation, réglage du Profil
 │   │   ├── links.ts                # Liens vers la pile d’un autre onglet (section du livre, jour du carnet, pratique type)
 │   │   ├── format.ts               # Formats partagés (durées)
@@ -111,7 +112,7 @@ Règles :
 - Tables : `training_cycles` (+ `status`, `ended_at`, `created_at`), `daily_reports` (+ `obstacle_ids`, `remedy_ids` en JSON), `reminder_ratings`, `reminder_notes`.
 
 ### 5.2 Méditations
-- **Pratiques types** ([sitting-sessions.ts](../src/features/meditations/sitting-sessions.ts)) : 9 séances (une par étape, deux pour l'étape 5 : pensées / émotions), chacune en **20, 30 ou 40 min**. Pas d'enregistrement dédié : la séance enchaîne les pratiques du livre, avec la cloche du livre entre chaque partie. Deux versions, au choix sur l'écran de la pratique type (dernier choix mémorisé sur l'appareil) :
+- **Pratiques types** ([sitting-sessions.ts](../src/features/meditations/sitting-sessions.ts)) : 9 séances (une par étape, deux pour l'étape 5 : pensées / émotions), chacune en **20, 30 ou 40 min**. Pas d'enregistrement dédié : la séance enchaîne les pratiques du livre, avec la cloche du livre entre chaque partie et trois cloches à la fin (comprises dans la durée). Deux versions, au choix sur l'écran de la pratique type (dernier choix mémorisé sur l'appareil) :
   - **Guidée** (`full`) : le **guidage** de chaque pratique (sa partie parlée, sans cloches ni silence final, découpée par `audio:build`) puis un temps de **pratique en silence**.
   - **Épurée** (`light`) : seule l'**annonce du titre** de chaque pratique (clip `title` : la première phrase du guidage, jusqu'à la première pause d'1 s), puis le silence.
   - Répartition : chaque pratique dure max(sa voix, k × les minutes prévues par le livre), k étant choisi pour que la séance dure exactement 20, 30 ou 40 min. Le temps suit donc les **proportions du livre** (une fourchette compte pour son milieu) ; en version épurée, la voix étant courte, la proportion est exacte.
@@ -120,11 +121,13 @@ Règles :
   - P29 n'a pas d'audio : pratique en silence. P42 et P43 contiennent leur propre introduction et dédicace : pas d'introduction ni de conclusion génériques autour, et le silence se place **avant** la dédicace (découpée en clip `outro`).
 - **Audios du livre** : les 136 audios, par partie, filtrables (pratiques / exposés / tout).
 - **Minuteur libre** : durée au choix, cloche au début, à la fin et éventuellement à intervalles réguliers.
-- **Séances** : chaque séance de pratique jouée dans l'app (pratique guidée, pratique type, minuteur ; pas les exposés) est enregistrée dans `meditation_sessions` quand elle se termine ou qu'on l'arrête après au moins 1 min (durée réellement écoutée). On peut **ajouter une séance** faite sans l'app (date, heure, durée : `kind = 'manual'`) et en supprimer. Les séances sont indépendantes du carnet.
+- **Séances** : chaque séance de pratique jouée dans l'app (pratique guidée, depuis les Méditations ou le lecteur du livre, pratique type, minuteur ; pas les exposés) est enregistrée dans `meditation_sessions` quand elle se termine ou qu'on l'arrête après au moins 1 min (durée réellement écoutée). On peut **ajouter une séance** faite sans l'app (date, heure, durée : `kind = 'manual'`) et en supprimer. Les séances sont indépendantes du carnet.
 
 ### 5.3 Livre
 - `npm run content:import` lit l'API REST WordPress (articles, catégories, page « Table des matières »), supprime les shortcodes WPBakery et produit des blocs structurés (titres, paragraphes avec gras/italique/liens, listes) + URL audio et PDF.
 - Résultat actuel : **148 sections, 13 parties, 136 audios**, environ 730 Ko.
+- **Images** : les 16 schémas et illustrations du site (schémas 1 à 3, écosystème et tableau du protocole dans E68, posture P9, étirements P8) sont téléchargés par l'import dans `assets/book/` et embarqués (`src/content/generated/book-images.ts`, par URL d'origine) : le livre reste lisible hors connexion. Affichés sur fond blanc (les schémas sont transparents), avec leur légende (`h5` du site).
+- **Intertitres** : le site écrit souvent ses intertitres en paragraphe gras (« Descriptif », « Les rappels instantanés », « 1 – La paresse ») ; un paragraphe entièrement gras, court, sans ponctuation finale ni italique (citations) devient un intertitre de niveau 4.
 - Écrans : sommaire à parties dépliables (badges E/P, icône audio, coche « lue »), recherche plein texte (insensible aux accents, titres d'abord), lecture avec lecteur audio intégré et boutons section précédente / suivante.
 - Progression : table `book_progress` (une ligne par section ouverte, `read_at` posé quand on atteint la fin du texte). Elle alimente « Reprendre la lecture » (sommaire et accueil) et sera synchronisée comme les autres tables.
 - Particularités du site dont l'import tient compte :

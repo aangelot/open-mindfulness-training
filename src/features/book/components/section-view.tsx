@@ -1,6 +1,8 @@
+import { Image } from 'expo-image';
 import { Linking, StyleSheet, View } from 'react-native';
 
-import { fontFamily, spacing, useTheme } from '@/core/theme';
+import { BOOK_IMAGES } from '@/content/generated/book-images';
+import { fontFamily, radius, spacing, useTheme } from '@/core/theme';
 import { Text } from '@/ui';
 
 import type { Block, Inline, Section } from '@/core/book/types';
@@ -22,11 +24,29 @@ function BlockView({ block }: { block: Block }) {
     case 'heading':
       return (
         <Text
-          variant={block.level === 3 ? 'subtitle' : 'body'}
+          variant="subtitle"
           color="heading"
           accessibilityRole="header"
-          style={[styles.heading, block.level === 4 && styles.h4]}>
+          style={block.level === 3 ? styles.h3 : styles.h4}>
           <Inlines runs={block.inlines} />
+        </Text>
+      );
+    case 'image':
+      return (
+        // On a white panel: the diagrams have a transparent background and dark lines.
+        <View style={[styles.figure, { maxWidth: block.width + 2 * spacing.sm }]}>
+          <Image
+            source={BOOK_IMAGES[block.url] ?? { uri: block.url }}
+            style={{ width: '100%', aspectRatio: block.width / block.height }}
+            contentFit="contain"
+            accessibilityIgnoresInvertColors
+          />
+        </View>
+      );
+    case 'caption':
+      return (
+        <Text variant="small" color="textMuted" style={styles.caption}>
+          {block.text}
         </Text>
       );
     case 'paragraph':
@@ -69,8 +89,10 @@ function Inlines({ runs }: { runs: Inline[] }) {
 
 const styles = StyleSheet.create({
   body: { gap: spacing.md },
-  heading: { marginTop: spacing.sm },
-  h4: { fontFamily: fontFamily(600), fontWeight: '600' },
+  h3: { marginTop: spacing.lg },
+  h4: { fontSize: 18, lineHeight: 26, marginTop: spacing.sm },
+  figure: { width: '100%', alignSelf: 'center', backgroundColor: '#ffffff', borderRadius: radius.md, padding: spacing.sm },
+  caption: { textAlign: 'center', marginTop: -spacing.sm },
   list: { gap: spacing.sm },
   item: { flexDirection: 'row', gap: spacing.sm, paddingLeft: spacing.xs },
   marker: { minWidth: 16 },

@@ -11,8 +11,18 @@ export const normalize = (s: string) =>
     .toLowerCase()
     .replace(/[’‘]/g, "'");
 
-const blockText = (b: Block) =>
-  b.type === 'list' ? b.items.map((item) => item.map((i) => i.text).join('')).join('\n') : b.inlines.map((i) => i.text).join('');
+function blockText(b: Block): string {
+  switch (b.type) {
+    case 'list':
+      return b.items.map((item) => item.map((i) => i.text).join('')).join('\n');
+    case 'image':
+      return '';
+    case 'caption':
+      return b.text;
+    default:
+      return b.inlines.map((i) => i.text).join('');
+  }
+}
 
 interface IndexedSection {
   entry: SectionEntry;

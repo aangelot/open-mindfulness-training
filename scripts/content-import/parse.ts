@@ -74,6 +74,30 @@ const inlinesOf = (el: HTMLElement) => {
 const isEmpty = (inlines: Inline[]) =>
   inlines.length === 0 || inlines.every((i) => /^[\s….]*$/.test(i.text));
 
+/**
+ * The site often writes subheadings as a bold paragraph ("Descriptif", "Les rappels instantanés",
+ * "1 – La paresse"). A short, entirely bold paragraph that does not read as a sentence
+ * (no final punctuation, no italics: quotations) becomes a level-4 heading.
+ */
+export function isBoldHeading(inlines: Inline[]): boolean {
+  const text = inlines.map((i) => i.text).join('').trim();
+  return (
+    inlines.every((i) => i.bold && !i.italic && !i.href) &&
+    text.length > 0 &&
+    text.length <= 100 &&
+    !text.includes('\n') &&
+    !/[.:!?;,…]$/.test(text)
+  );
+}
+
+/** Images of the book are diagrams and illustrations, served full size or as "-1024x650". */
+function pushImage(img: HTMLElement, blocks: Block[]) {
+  const url = img.getAttribute('src');
+  const width = Number(img.getAttribute('width'));
+  const height = Number(img.getAttribute('height'));
+  if (url && width > 0 && height > 0) blocks.push({ type: 'image', url, width, height });
+}
+
 export interface ParsedPost {
   /** Text of the h3 opening the content, if any (often the human title). Kept in `blocks`. */
   title: string | null;
@@ -122,13 +146,22 @@ export function parsePostHtml(rendered: string): ParsedPost {
   const blocks: Block[] = [];
   let title: string | null = null;
 
-  for (const el of root.querySelectorAll('h3, h4, p, ul, ol')) {
+  for (const el of root.querySelectorAll('h3, h4, h5, p, ul, ol, img')) {
     // Skip elements nested in a list item: they are handled with the list.
     if (el.closest('li') && el.tagName !== 'UL' && el.tagName !== 'OL') continue;
     if ((el.tagName === 'UL' || el.tagName === 'OL') && el.parentNode?.closest?.('li')) continue;
 
     const tag = el.tagName.toLowerCase();
-    if (tag === 'h3' || tag === 'h4') {
+    if (tag === 'img') {
+      pushImage(el, blocks);
+    } else if (tag === 'h5') {
+      // Only used as diagram captions ("Schéma 1", then its title).
+      const text = inlinesOf(el).map((i) => i.text).join('').trim();
+      const prev = blocks.at(-1);
+      if (!text) continue;
+      if (prev?.type === 'caption') prev.text += `\n${text}`;
+      else blocks.push({ type: 'caption', text });
+    } else if (tag === 'h3' || tag === 'h4') {
       const inlines = inlinesOf(el).map(({ text }) => ({ text })); // headings are styled by the app
       if (isEmpty(inlines)) continue;
       if (title === null && tag === 'h3' && blocks.length === 0) {
@@ -137,7 +170,9 @@ export function parsePostHtml(rendered: string): ParsedPost {
       blocks.push({ type: 'heading', level: tag === 'h3' ? 3 : 4, inlines });
     } else if (tag === 'p') {
       const inlines = inlinesOf(el);
-      if (!isEmpty(inlines)) blocks.push({ type: 'paragraph', inlines });
+      if (isEmpty(inlines)) continue;
+      if (isBoldHeading(inlines)) blocks.push({ type: 'heading', level: 4, inlines: [{ text: inlines.map((i) => i.text).join('') }] });
+      else blocks.push({ type: 'paragraph', inlines });
     } else {
       const items = el.childNodes
         .filter((n): n is HTMLElement => n.nodeType === NodeType.ELEMENT_NODE && (n as HTMLElement).tagName === 'LI')
@@ -149,6 +184,8 @@ export function parsePostHtml(rendered: string): ParsedPost {
       const prev = blocks.at(-1);
       if (prev?.type === 'list' && prev.ordered === ordered) prev.items.push(...items);
       else blocks.push({ type: 'list', ordered, items });
+      // An image inside a bullet (P1) follows the list, which the next bullet does not join.
+      for (const img of el.querySelectorAll('img')) pushImage(img, blocks);
     }
   }
 

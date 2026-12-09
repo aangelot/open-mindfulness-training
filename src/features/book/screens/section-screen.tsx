@@ -5,6 +5,7 @@ import { StyleSheet, View, type NativeScrollEvent, type NativeSyntheticEvent } f
 
 import { AudioPlayerBar } from '@/core/audio/player-bar';
 import { openSittingSession } from '@/core/links';
+import { MIN_RECORDED_SECONDS, recordSession } from '@/core/meditation-sessions';
 import { weekSittingSessions } from '@/core/program';
 import { spacing, useTheme } from '@/core/theme';
 import { BackLink, Button, Card, Icon, Screen, Text } from '@/ui';
@@ -74,7 +75,23 @@ export function SectionScreen({ id, embedded = false }: { id: string; embedded?:
           maybeMarkRead(contentOffset.y + layoutMeasurement.height, contentSize.height);
         },
       }}>
-      {section.audioUrl ? <AudioPlayerBar key={section.id} url={section.audioUrl} title={section.title} /> : null}
+      {section.audioUrl ? (
+        <AudioPlayerBar
+          key={section.id}
+          url={section.audioUrl}
+          title={section.title}
+          // Practices count as meditations, as when played from Méditations (not talks or summaries).
+          onListened={
+            section.kind === 'pratique'
+              ? ({ startedAt, listenedSeconds }) => {
+                  if (listenedSeconds >= MIN_RECORDED_SECONDS) {
+                    void recordSession({ kind: 'guided', contentRef: section.ref, startedAt, durationSeconds: listenedSeconds });
+                  }
+                }
+              : undefined
+          }
+        />
+      ) : null}
       <SectionView section={section} />
       {section.kind === 'pratique-type' && part.step !== null ? <GuidedPractice step={part.step} /> : null}
       {embedded ? null : (

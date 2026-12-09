@@ -4,24 +4,13 @@
  */
 import { desc, eq, isNull } from 'drizzle-orm';
 import { useLiveQuery } from 'drizzle-orm/expo-sqlite';
-import { randomUUID } from 'expo-crypto';
 
 import { db } from '@/core/db/client';
-import { meditationSessions, type MeditationKind } from '@/core/db/schema';
+import { meditationSessions } from '@/core/db/schema';
+
+export { MIN_RECORDED_SECONDS, recordSession } from '@/core/meditation-sessions';
 
 export type MeditationSession = typeof meditationSessions.$inferSelect;
-
-/** Sessions stopped before this are not recorded. */
-export const MIN_RECORDED_SECONDS = 60;
-
-export async function recordSession(session: {
-  kind: MeditationKind;
-  contentRef: string | null;
-  startedAt: string;
-  durationSeconds: number;
-}) {
-  await db.insert(meditationSessions).values({ id: randomUUID(), ...session });
-}
 
 export async function deleteSession(id: string) {
   const at = new Date().toISOString();

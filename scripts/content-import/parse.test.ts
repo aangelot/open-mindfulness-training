@@ -27,7 +27,7 @@ describe('parsePostHtml', () => {
   });
 
   it('keeps inline styles and merges one-item lists', () => {
-    expect(parsed.blocks[1]).toEqual({ type: 'paragraph', inlines: [{ text: 'Descriptif', bold: true }] });
+    expect(parsed.blocks[1]).toEqual({ type: 'heading', level: 4, inlines: [{ text: 'Descriptif' }] });
     expect(parsed.blocks[2]).toEqual({ type: 'paragraph', inlines: [{ text: 'Bien sentir son corps, l’essentiel.' }] });
     const list = parsed.blocks[3];
     expect(list.type).toBe('list');
@@ -38,7 +38,7 @@ describe('parsePostHtml', () => {
   });
 
   it('drops the opening heading once it is used as title', () => {
-    expect(dropTitleHeading(parsed.blocks, 'Apprendre à « sentir son corps »')[0].type).toBe('paragraph');
+    expect(dropTitleHeading(parsed.blocks, 'Apprendre à « sentir son corps »')[0]).toMatchObject({ type: 'heading', level: 4 });
   });
 
   it("keeps the man's voice when the page offers both", () => {
@@ -55,6 +55,30 @@ describe('parsePostHtml', () => {
     expect(parsePostHtml(audio('Audio 1', 'P10') + audio('Audio femme', 'P10-F') + audio('Audio homme', 'P10-H')).audioUrl).toBe(
       'https://site/P10.mp3',
     );
+  });
+
+  it('turns short bold paragraphs into subheadings, not bold sentences or quotations', () => {
+    const { blocks } = parsePostHtml(
+      '<p><strong>1 – La paresse</strong></p><p><strong>Voir la conclusion.</strong></p><p><strong>En bref :</strong></p>' +
+        '<p><strong><em>« Sois le changement »</em></strong></p><p><strong>Gras</strong> et normal</p>',
+    );
+    expect(blocks.map((b) => b.type)).toEqual(['heading', 'paragraph', 'paragraph', 'paragraph', 'paragraph']);
+  });
+
+  it('keeps images in place, with their captions', () => {
+    const img = (name: string) => `<img class="aligncenter" src="https://site/${name}.png" alt="" width="980" height="622" srcset="x 300w" />`;
+    const { blocks } = parsePostHtml(
+      `<p>Le schéma ci-dessous :</p><h5>${img('s1')}</h5><h5>Schéma 1</h5><h5>Le modèle</h5>` +
+        `<ul><li>Le regard.<br />……<br />${img('p1')}</li></ul><ul><li>Ensuite.</li></ul>`,
+    );
+    expect(blocks).toEqual([
+      { type: 'paragraph', inlines: [{ text: 'Le schéma ci-dessous :' }] },
+      { type: 'image', url: 'https://site/s1.png', width: 980, height: 622 },
+      { type: 'caption', text: 'Schéma 1\nLe modèle' },
+      { type: 'list', ordered: false, items: [[{ text: 'Le regard.\n……' }]] },
+      { type: 'image', url: 'https://site/p1.png', width: 980, height: 622 },
+      { type: 'list', ordered: false, items: [[{ text: 'Ensuite.' }]] },
+    ]);
   });
 
   it('decodes every entity and drops leading arrow markers', () => {

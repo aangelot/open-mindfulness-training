@@ -4,7 +4,7 @@
  * There is no dedicated recording: a session chains the practices of the step
  * (the book's own audios, cut by scripts/audio-pack) and gives each one silent
  * practice time, in proportion to the minutes the book plans for it. A bell
- * marks every change. Two versions:
+ * marks every change, three close the session. Two versions:
  *   - full: the guidance of each practice, then silent practice time;
  *   - light: only the announcement of each practice (its first words), then silence.
  *
@@ -28,6 +28,9 @@ export interface SittingOptions {
   version: SittingVersion;
   minutes: TargetMinutes;
 }
+
+/** Bells ringing one after the other at the end of a session. */
+export const CLOSING_BELLS = 3;
 
 const ALL = TARGET_MINUTES;
 const LONG = [30, 40] as const;
@@ -186,8 +189,8 @@ export function composeSitting(
 
   const introSeconds = def.selfContained ? 0 : SESSION_INTRO.minutes * 60;
   const conclusionSeconds = def.selfContained ? 0 : SESSION_CONCLUSION.minutes * 60;
-  // A bell opens every part and closes the session.
-  const bells = (steps.length + (def.selfContained ? 0 : 2) + 1) * BELL_SECONDS;
+  // A bell opens every part, three close the session.
+  const bells = (steps.length + (def.selfContained ? 0 : 2) + CLOSING_BELLS) * BELL_SECONDS;
   const available = options.minutes * 60 - introSeconds - conclusionSeconds - bells;
 
   const spoken = (s: (typeof steps)[number]) => s.voiceSeconds + s.outroSeconds;
@@ -241,6 +244,6 @@ export function sittingPlan(
   if (session.conclusionSeconds > 0) {
     parts.push({ label: labels.conclusion, silent: true, items: [bell, { kind: 'silence', seconds: session.conclusionSeconds }] });
   }
-  parts[parts.length - 1].items.push(bell);
+  for (let i = 0; i < CLOSING_BELLS; i++) parts[parts.length - 1].items.push(bell);
   return { title: labels.title, subtitle: labels.subtitle, parts };
 }

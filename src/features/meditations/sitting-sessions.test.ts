@@ -99,8 +99,8 @@ describe('sitting sessions', () => {
     // P29 has no audio: a labelled silence.
     expect(plan.parts[4]).toMatchObject({ silent: true, items: [{ kind: 'bell' }, { kind: 'silence' }] });
     expect(plan.parts[3].items.map((i) => i.kind)).toEqual(['bell', 'guide', 'silence']);
-    // The session ends on a bell.
-    expect(plan.parts.at(-1)!.items.at(-1)).toEqual({ kind: 'bell' });
+    // The session ends on three bells.
+    expect(plan.parts.at(-1)!.items.map((i) => i.kind)).toEqual(['bell', 'silence', 'bell', 'bell', 'bell']);
   });
 
   it('announce every practice with audio in the light version, P9 included', () => {
@@ -119,6 +119,6 @@ describe('sitting sessions', () => {
     const def = SITTING_SESSIONS.find((s) => s.id === 'etape-7')!;
     const plan = sittingPlan(composeSitting(def, { version, minutes: 30 }, practiceClips), practiceClips, labels);
     expect(plan.parts).toHaveLength(1);
-    expect(plan.parts[0].items.map((i) => i.kind)).toEqual(['bell', version === 'full' ? 'guide' : 'title', 'silence', 'outro', 'bell']);
+    expect(plan.parts[0].items.map((i) => i.kind)).toEqual(['bell', version === 'full' ? 'guide' : 'title', 'silence', 'outro', 'bell', 'bell', 'bell']);
   });
 });
